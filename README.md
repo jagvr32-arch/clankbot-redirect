@@ -1,0 +1,2 @@
+# clankbot-redirect
+a redirect
